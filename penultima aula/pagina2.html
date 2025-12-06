@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Computação em Nuvem — Página Informativa</title>
+  <style>
+    /* Variáveis de cores e estilo */
+    :root {
+      --bg: #0f1724;
+      --card: #111827;
+      --muted: #9aa4b2;
+      --accent: #3b82f6;
+      --accent-dark: #2563eb;
+      --radius: 12px;
+      --maxw: 1100px;
+      --transition: 0.3s;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+
+    /* Reset básico */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: linear-gradient(180deg,#071021 0%, var(--bg) 100%); color: #e6eef6; line-height: 1.5; }
+
+    .container { max-width: var(--maxw); margin: 36px auto; padding: 24px; }
+
+    /* Header */
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .logo { width: 56px; height: 56px; border-radius: var(--radius); background: linear-gradient(135deg,var(--accent),var(--accent-dark)); display: flex; align-items: center; justify-content: center; font-size: 24px; }
+    h1 { font-size: 20px; }
+    .sub { color: var(--muted); font-size: 13px; }
+    nav a {
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.06);
+      color: inherit;
+      margin-left: 6px;
+      transition: var(--transition);
+    }
+    nav a:hover { background: rgba(59,130,246,0.2); }
+    nav a.primary {
+      background: linear-gradient(90deg,var(--accent),var(--accent-dark));
+      border: none;
+      color: #fff;
+      font-weight: 500;
+    }
+    nav a.primary:hover { filter: brightness(1.1); }
+
+    /* Hero Section */
+    .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 28px; }
+    .card { background: var(--card); border-radius: var(--radius); padding: 20px; box-shadow: 0 8px 30px rgba(2,6,23,0.6); transition: var(--transition); }
+    .card:hover { transform: scale(1.03); box-shadow: 0 8px 20px rgba(0,0,0,0.25); }
+    .lead { font-size: 16px; color: #dfe9f8; margin-bottom: 16px; }
+    .features { display: flex; gap: 12px; margin-top: 14px; flex-wrap: wrap; }
+    .feature { flex: 1; background: rgba(255,255,255,0.03); padding: 14px; border-radius: 10px; text-align: center; transition: var(--transition); }
+    .feature:hover { background: rgba(59,130,246,0.15); }
+    .feature h3 { font-size: 14px; margin-bottom: 6px; }
+    .feature p { font-size: 13px; color: var(--muted); }
+
+    .cards-row { display: flex; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+    .card.small { padding: 14px; flex: 1; }
+
+    /* Image Hero */
+    .image-panel { border-radius: 12px; overflow: hidden; }
+    .image-panel img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* Grid de conteúdo */
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 20px; }
+    .grid .card { min-height: 160px; }
+
+    /* Footer */
+    footer { margin-top: 28px; color: var(--muted); font-size: 13px; text-align: center; }
+
+    /* Navegação entre páginas */
+    .page-nav { display: flex; justify-content: center; gap: 12px; margin-top: 25px; }
+    .page-nav a {
+      background: linear-gradient(90deg,var(--accent),var(--accent-dark));
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: var(--radius);
+      text-decoration: none;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+    .page-nav a:hover { filter: brightness(1.15); transform: translateY(-2px); }
+
+    /* Responsividade */
+    @media(max-width:980px) { .hero { grid-template-columns: 1fr; } .image-panel { height: 240px; } }
+    @media(max-width:560px) { .grid { grid-template-columns: 1fr; } nav { flex-direction: column; gap: 8px; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>☁️</div>
+        <div>
+          <h1>Computação em Nuvem</h1>
+          <div class="sub">Visão geral, benefícios, modelos e como começar</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#contato" class="primary">Fale conosco</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero">
+      <section class="card">
+        <p class="lead">A computação em nuvem permite acessar recursos computacionais sob demanda, incluindo servidores, armazenamento e aplicativos, de qualquer lugar com internet.</p>
+        <div class="features">
+          <div class="feature"><h3>Infraestrutura Sob Demanda</h3><p>Serviços escaláveis sem necessidade de hardware próprio.</p></div>
+          <div class="feature"><h3>Armazenamento e Backup</h3><p>Salve dados de forma segura e confiável na nuvem.</p></div>
+          <div class="feature"><h3>Plataformas e Serviços</h3><p>Use aplicativos, bancos de dados e ferramentas online.</p></div>
+        </div>
+        <div class="cards-row">
+          <div class="card small">
+            <strong>Benefícios</strong>
+            <div class="sub">Escalabilidade, economia e acessibilidade</div>
+            <p style="color: var(--muted); margin-top:10px;">Redução de custos e maior flexibilidade.</p>
+          </div>
+          <div class="card small">
+            <strong>Riscos & Segurança</strong>
+            <div class="sub">Privacidade, compliance e disponibilidade</div>
+            <p style="color: var(--muted); margin-top:10px;">Escolha provedores confiáveis e mantenha boas práticas de segurança.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Imagem Hero -->
+      <aside class="image-panel card" aria-hidden>
+        <img src="nuvem.webp" alt="Ilustração de computação em nuvem">
+      </aside>
+    </main>
+
+    <!-- Conteúdo -->
+    <section id="sobre" class="grid">
+      <div class="card">
+        <h3>O que é Computação em Nuvem</h3>
+        <p style="color: var(--muted);">A computação em nuvem fornece serviços de computação através da internet, oferecendo flexibilidade e escalabilidade.</p>
+      </div>
+      <div class="card" id="modelos">
+        <h3>Modelos de Nuvem</h3>
+        <ul style="color: var(--muted);">
+          <li>Infraestrutura como Serviço (IaaS)</li>
+          <li>Plataforma como Serviço (PaaS)</li>
+          <li>Software como Serviço (SaaS)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Como Começar</h3>
+        <ol style="color: var(--muted);">
+          <li>Escolha um provedor confiável</li>
+          <li>Determine recursos e orçamento</li>
+          <li>Implemente serviços na nuvem</li>
+          <li>Monitore desempenho e segurança</li>
+        </ol>
+      </div>
+      <div class="card" id="contato">
+        <h3>Fale Conosco</h3>
+        <p style="color: var(--muted);">Envie um e-mail para <a href="mailto:contato@exemplo.com" style="color: var(--accent);">contato@exemplo.com</a></p>
+      </div>
+    </section>
+
+    <!-- Navegação entre páginas -->
+    <div class="page-nav">
+      <a href="pagina1.html">Página 1</a>
+      <a href="pagina3.html">Página 3</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="sub">Criado automaticamente — conteúdo de exemplo.</div>
+    </footer>
+  </div>
+</body>
+</html>

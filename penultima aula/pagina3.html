@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internet das Coisas — Página Informativa</title>
+  <style>
+    :root {
+      --bg:#0f1724; --card:#111827; --muted:#9aa4b2; --accent:#f59e0b; --glass: rgba(255,255,255,0.03);
+      --radius:12px; --gap:18px; --maxw:1100px; --transition:0.3s;
+      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+    }
+    *{box-sizing:border-box;}
+    html,body{height:100%; margin:0; background:linear-gradient(180deg,#071021 0%, var(--bg) 100%); color:#e6eef6;}
+    .container{max-width:var(--maxw); margin:36px auto; padding:24px;}
+
+    /* Header */
+    header{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;}
+    .brand{display:flex; align-items:center; gap:14px;}
+    .logo{width:56px; height:56px; border-radius:var(--radius); background:linear-gradient(135deg,var(--accent),#d97706); display:flex; align-items:center; justify-content:center; box-shadow:0 6px 24px rgba(245,158,11,0.15);}
+    .logo svg{width:34px; height:34px;}
+    h1{font-size:20px; margin:0;}
+    .sub{color:var(--muted); font-size:13px;}
+    nav{display:flex; gap:10px; flex-wrap:wrap;}
+    .btn{background:transparent; border:1px solid rgba(255,255,255,0.06); padding:8px 14px; border-radius:10px; color:inherit; text-decoration:none; text-align:center; transition:var(--transition);}
+    .btn:hover{background:rgba(245,158,11,0.15);}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),#d97706); border:0; color:white;}
+    .btn.primary:hover{filter:brightness(1.15); transform:translateY(-2px);}
+
+    /* Hero Section */
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:24px; margin-top:28px;}
+    .card{background:var(--card); border-radius:var(--radius); padding:18px; box-shadow:0 8px 30px rgba(2,6,23,0.6); transition:transform 0.4s ease, box-shadow 0.4s ease;}
+    .card:hover{transform:scale(1.05); box-shadow:0 8px 20px rgba(0,0,0,0.25);}
+    .lead{font-size:16px; color:#dfe9f8;}
+    .features{display:flex; gap:12px; margin-top:14px;}
+    .feature{flex:1; padding:12px; background:var(--glass); border-radius:10px; text-align:center; transition:var(--transition);}
+    .feature:hover{background:rgba(245,158,11,0.15);}
+    .feature h3{margin:0; font-size:14px;}
+    .feature p{margin:6px 0 0; color:var(--muted); font-size:13px;}
+
+    .image-panel{height:100%; border-radius:10px; overflow:hidden;}
+    .image-panel img{width:100%; height:100%; object-fit:cover; display:block;}
+
+    .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:20px;}
+    .grid .card{min-height:160px;}
+    .cards-row{display:flex; gap:12px; margin-top:12px; flex-wrap:wrap;}
+    .card.small{padding:12px; flex:1;}
+
+    footer{margin-top:28px; color:var(--muted); font-size:13px; text-align:center;}
+    a.link{color:var(--accent); text-decoration:none;}
+
+    .anim-img{opacity:0; animation:fadeIn 1.2s ease forwards;}
+    @keyframes fadeIn{from{opacity:0; transform:translateY(20px);}to{opacity:1; transform:translateY(0);}}
+
+    @media (max-width:980px){.hero{grid-template-columns:1fr} .image-panel{height:240px}}
+    @media (max-width:560px){.grid{grid-template-columns:1fr} nav{flex-direction:column; gap:8px;}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="9" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+            <path d="M12 3v18M3 12h18" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1>Internet das Coisas (IoT)</h1>
+          <div class="sub">Conectando dispositivos, dados e automação do dia a dia</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#sobre" class="btn">Sobre</a>
+        <a href="#casos" class="btn">Casos</a>
+        <a href="#contato" class="btn primary">Fale conosco</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero">
+      <section class="card">
+        <p class="lead">A Internet das Coisas conecta dispositivos e sensores à internet, permitindo monitoramento, automação e análise de dados em tempo real.</p>
+
+        <div class="features">
+          <div class="feature"><h3>Dispositivos Conectados</h3><p>Equipamentos que comunicam dados continuamente.</p></div>
+          <div class="feature"><h3>Automação Residencial</h3><p>Controle inteligente de luz, temperatura e segurança.</p></div>
+          <div class="feature"><h3>Análise de Dados</h3><p>Informações em tempo real para decisões rápidas.</p></div>
+        </div>
+
+        <div class="cards-row">
+          <div class="card small">
+            <strong>Benefícios</strong>
+            <div class="sub">Eficiência, conforto e insights</div>
+            <p style="color:var(--muted); margin-top:10px">Monitoramento contínuo e otimização de recursos.</p>
+          </div>
+
+          <div class="card small">
+            <strong>Riscos & Segurança</strong>
+            <div class="sub">Privacidade, vulnerabilidades e compliance</div>
+            <p style="color:var(--muted); margin-top:10px">Proteção dos dados e uso responsável dos dispositivos conectados.</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="image-panel card" aria-hidden>
+        <img src="internet.jpg" alt="Ilustração de Internet das Coisas">
+      </aside>
+    </main>
+
+    <!-- Conteúdo -->
+    <section id="sobre" class="grid">
+      <div class="card">
+        <h3>Sobre IoT</h3>
+        <p style="color:var(--muted)">IoT envolve dispositivos conectados que coletam e compartilham dados, automatizando processos e criando novas experiências digitais.</p>
+      </div>
+      <div class="card" id="casos">
+        <h3>Casos de Uso</h3>
+        <ul style="color:var(--muted)">
+          <li>Smart Homes - Automação de residências</li>
+          <li>Indústria 4.0 - Monitoramento de máquinas</li>
+          <li>Saúde - Sensores para pacientes remotos</li>
+          <li>Cidades Inteligentes - Semáforos e iluminação conectados</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Como Começar</h3>
+        <ol style="color:var(--muted)">
+          <li>Identifique dispositivos a conectar</li>
+          <li>Configure sensores e redes</li>
+          <li>Implemente plataforma de dados</li>
+          <li>Monitore resultados e otimize processos</li>
+        </ol>
+      </div>
+      <div class="card" id="contato">
+        <h3>Fale Conosco</h3>
+        <p style="color:var(--muted)">Envie um e-mail para <a class="link" href="mailto:contato@exemplo.com">contato@exemplo.com</a></p>
+      </div>
+    </section>
+
+    <!-- Navegação entre páginas -->
+    <div style="display:flex; justify-content:center; gap:12px; margin-top:25px;">
+      <a href="pagina1iot.html" class="btn primary">não clicar</a>
+      <a href="pagina1.html" class="btn primary">Ir para Página1</a>
+    </div>
+
+    <footer>
+      <div class="sub">Criado automaticamente — conteúdo de exemplo.</div>
+    </footer>
+  </div>
+</body>
+</html>

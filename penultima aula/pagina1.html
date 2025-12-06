@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inteligência Artificial & Automação — Página Informativa</title>
+  <style>
+    :root{
+      --bg:#0f1724; --card:#111827; --muted:#9aa4b2; --accent:#7c3aed; --glass: rgba(255,255,255,0.03);
+      --radius:12px; --gap:18px; --maxw:1100px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box;}
+    html,body{height:100%; margin:0; background:linear-gradient(180deg,#071021 0%, #0f1724 100%); color:#e6eef6;}
+    .container{max-width:var(--maxw); margin:36px auto; padding:24px;}
+
+    header{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;}
+    .brand{display:flex; align-items:center; gap:14px;}
+    .logo{width:56px; height:56px; border-radius:12px; background:linear-gradient(135deg,var(--accent),#4f46e5); display:flex; align-items:center; justify-content:center; box-shadow:0 6px 24px rgba(124,58,237,0.15);}
+    .logo svg{width:34px; height:34px;}
+    h1{font-size:20px; margin:0;}
+    .sub{color:var(--muted); font-size:13px;}
+
+    nav{display:flex; gap:10px; flex-wrap:wrap;}
+    .btn{background:transparent; border:1px solid rgba(255,255,255,0.06); padding:8px 14px; border-radius:10px; color:inherit; text-decoration:none; text-align:center; display:inline-block;}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),#4f46e5); border:0; color:white;}
+
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:24px; margin-top:28px;}
+    .card{background:var(--card); border-radius:var(--radius); padding:18px; box-shadow:0 8px 30px rgba(2,6,23,0.6);}
+    .lead{font-size:16px; color:#dfe9f8;}
+    .features{display:flex; gap:12px; margin-top:14px;}
+    .feature{flex:1; padding:12px; background:var(--glass); border-radius:10px; text-align:center;}
+    .feature h3{margin:0; font-size:14px;}
+    .feature p{margin:6px 0 0; color:var(--muted); font-size:13px;}
+
+    .image-panel{height:100%; border-radius:10px; overflow:hidden;}
+    .image-panel img{width:100%; height:100%; object-fit:cover; display:block;}
+
+    .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:20px;}
+    .grid .card{min-height:160px;}
+
+    .cards-row{display:flex; gap:12px; margin-top:12px; flex-wrap:wrap;}
+    .card.small{padding:12px; flex:1;}
+
+    .examples{display:grid; grid-template-columns:repeat(3,1fr); gap:12px;}
+    .example{padding:12px; border-radius:10px; background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);}
+    .example h4{margin:8px 0 4px;}
+    .example p{margin:0; color:var(--muted); font-size:13px;}
+
+    footer{margin-top:28px; color:var(--muted); font-size:13px; text-align:center;}
+
+    a.link{color:var(--accent); text-decoration:none;}
+
+    .card { transition: transform 0.4s ease, box-shadow 0.4s ease; }
+    .card:hover { transform: scale(1.05); box-shadow: 0 8px 20px rgba(0,0,0,0.25); }
+
+    .anim-img { opacity: 0; animation: fadeIn 1.2s ease forwards; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width:980px){.hero{grid-template-columns:1fr} .image-panel{height:240px} .examples{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:560px){.examples{grid-template-columns:1fr} nav{display:flex; flex-direction:column; gap:8px;}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M3 12c0-5 4-9 9-9" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+            <path d="M21 12c0 5-4 9-9 9" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1>Inteligência Artificial & Automação</h1>
+          <div class="sub">Visão geral, casos de uso, e caminhos para automação</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#sobre" class="btn">Sobre</a>
+        <a href="#casos" class="btn">Casos</a>
+        <a href="#contato" class="btn primary">Fale conosco</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="card">
+        <p class="lead">A inteligência artificial (IA) e a automação estão transformando indústrias, serviços e tarefas cotidianas...</p>
+
+        <div class="features">
+          <div class="feature"><h3>Aprendizado de Máquina</h3><p>Modelos que aprendem com dados para tomar decisões.</p></div>
+          <div class="feature"><h3>Automação de Processos</h3><p>Fluxos que reduzem trabalho manual e erros.</p></div>
+          <div class="feature"><h3>IA Generativa</h3><p>Gera texto, imagens e código para acelerar tarefas criativas.</p></div>
+        </div>
+
+        <div class="cards-row">
+          <div class="card small">
+            <div style="display:flex; justify-content:space-between; align-items:center">
+              <div>
+                <strong>Benefícios</strong>
+                <div class="sub">Eficiência, escala e insights</div>
+              </div>
+              <div style="display:flex; gap:6px;"><div class="chip">+</div><div class="chip">Rápido</div></div>
+            </div>
+            <p style="color:var(--muted); margin-top:10px">Redução de custos e otimização de processos repetitivos.</p>
+          </div>
+
+          <div class="card small">
+            <strong>Riscos & Ética</strong>
+            <div class="sub">Privacidade, viés e governança</div>
+            <p style="color:var(--muted); margin-top:10px">Mitigar vieses e manter transparência nas decisões automatizadas.</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="image-panel card" aria-hidden>
+        <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769" alt="Ilustração tecnológica de redes e automação">
+      </aside>
+    </main>
+
+    <section id="sobre" class="grid">
+      <div class="card">
+        <h3>Sobre IA & Automação</h3>
+        <p style="color:var(--muted)">IA refere-se a sistemas que simulam inteligência humana, enquanto automação aplica tecnologia para reduzir tarefas manuais repetitivas.</p>
+      </div>
+      <div class="card">
+        <h3>Casos de Uso</h3>
+        <ul style="color:var(--muted)">
+          <li>Atendimento ao Cliente - Chatbots</li>
+          <li>Manufatura - Robôs colaborativos</li>
+          <li>Marketing & Vendas - Segmentação preditiva</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Como Começar</h3>
+        <ol style="color:var(--muted)">
+          <li>Mapeie processos repetitivos</li>
+          <li>Colete dados relevantes</li>
+          <li>Escolha uma POC</li>
+          <li>Monitore métricas</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Fale Conosco</h3>
+        <p style="color:var(--muted)">Envie um e-mail para <a class="link" href="mailto:contato@exemplo.com">contato@exemplo.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="sub">Criado automaticamente — conteúdo de exemplo.</div>
+    </footer>
+
+    <!-- Navegação entre páginas -->
+    <div style="display:flex; justify-content:center; gap:12px; margin-top:25px;">
+      <a href="pagina1info.html" class="btn primary">Página 1 Info</a>
+      <a href="pagina2.html" class="btn primary">Ir para Página 2</a>
+    </div>
+
+  </div>
+</body>
+</html>
+
